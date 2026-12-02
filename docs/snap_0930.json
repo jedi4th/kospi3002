@@ -1,6 +1,6 @@
 {
   "date": "20261203",
-  "time": "06:27:24",
+  "time": "06:35:15",
   "slot": "0930",
   "rows": [
     {
@@ -238,7 +238,7 @@
       "code": "033780",
       "amount_eok": 703.0,
       "change_pct": -0.3498542274052441,
-      "amount_rank": 56,
+      "amount_rank": 55,
       "price": 170900.0
     },
     {
@@ -343,7 +343,7 @@
       "code": "003550",
       "amount_eok": 183.0,
       "change_pct": 0.0,
-      "amount_rank": 137,
+      "amount_rank": 136,
       "price": 93100.0
     },
     {
@@ -546,7 +546,7 @@
       "code": "443060",
       "amount_eok": 117.0,
       "change_pct": -0.16068559185860032,
-      "amount_rank": 168,
+      "amount_rank": 170,
       "price": 186400.0
     },
     {
@@ -672,7 +672,7 @@
       "code": "000100",
       "amount_eok": 183.0,
       "change_pct": -1.606922126081578,
-      "amount_rank": 136,
+      "amount_rank": 137,
       "price": 79600.0
     },
     {
@@ -693,7 +693,7 @@
       "code": "009830",
       "amount_eok": 703.0,
       "change_pct": 2.696629213483148,
-      "amount_rank": 55,
+      "amount_rank": 56,
       "price": 22850.0
     },
     {
@@ -763,7 +763,7 @@
       "code": "175330",
       "amount_eok": 114.0,
       "change_pct": -0.6160164271047264,
-      "amount_rank": 174,
+      "amount_rank": 173,
       "price": 24200.0
     },
     {
@@ -826,7 +826,7 @@
       "code": "267270",
       "amount_eok": 158.0,
       "change_pct": -2.183908045977012,
-      "amount_rank": 148,
+      "amount_rank": 149,
       "price": 85100.0
     },
     {
@@ -1085,7 +1085,7 @@
       "code": "001450",
       "amount_eok": 114.0,
       "change_pct": 0.8450704225352101,
-      "amount_rank": 173,
+      "amount_rank": 174,
       "price": 35800.0
     },
     {
@@ -1120,7 +1120,7 @@
       "code": "028670",
       "amount_eok": 117.0,
       "change_pct": 1.9267822736030782,
-      "amount_rank": 170,
+      "amount_rank": 171,
       "price": 5290.0
     },
     {
@@ -1141,7 +1141,7 @@
       "code": "031210",
       "amount_eok": 17.3,
       "change_pct": 1.3123359580052396,
-      "amount_rank": 264,
+      "amount_rank": 263,
       "price": 38600.0
     },
     {
@@ -1190,7 +1190,7 @@
       "code": "486290",
       "amount_eok": 117.0,
       "change_pct": 0.6193693693693714,
-      "amount_rank": 171,
+      "amount_rank": 168,
       "price": 8935.0
     },
     {
@@ -1260,7 +1260,7 @@
       "code": "007340",
       "amount_eok": 33.7,
       "change_pct": -0.5115089514066473,
-      "amount_rank": 232,
+      "amount_rank": 231,
       "price": 38900.0
     },
     {
@@ -1449,7 +1449,7 @@
       "code": "005850",
       "amount_eok": 17.3,
       "change_pct": -1.1138613861386149,
-      "amount_rank": 263,
+      "amount_rank": 264,
       "price": 39950.0
     },
     {
@@ -1463,7 +1463,7 @@
       "code": "000240",
       "amount_eok": 12.3,
       "change_pct": 0.9374999999999911,
-      "amount_rank": 272,
+      "amount_rank": 271,
       "price": 19380.0
     },
     {
@@ -1505,7 +1505,7 @@
       "code": "375500",
       "amount_eok": 158.0,
       "change_pct": -0.7625272331154731,
-      "amount_rank": 149,
+      "amount_rank": 148,
       "price": 45550.0
     },
     {
@@ -1589,7 +1589,7 @@
       "code": "051600",
       "amount_eok": 33.7,
       "change_pct": 0.0,
-      "amount_rank": 231,
+      "amount_rank": 232,
       "price": 35000.0
     },
     {
@@ -1638,7 +1638,7 @@
       "code": "105190",
       "amount_eok": 110.0,
       "change_pct": 1.1639068874490066,
-      "amount_rank": 177,
+      "amount_rank": 176,
       "price": 84310.0
     },
     {
@@ -1666,7 +1666,7 @@
       "code": "395400",
       "amount_eok": 12.3,
       "change_pct": -1.84237461617196,
-      "amount_rank": 271,
+      "amount_rank": 272,
       "price": 4795.0
     },
     {
@@ -1792,7 +1792,7 @@
       "code": "229640",
       "amount_eok": 110.0,
       "change_pct": 3.30788804071247,
-      "amount_rank": 176,
+      "amount_rank": 177,
       "price": 40600.0
     },
     {
