@@ -3,4 +3,4 @@ Quotes=296
 Quote missing=4
 Daily=297/300
 Minute=0/300
-Previous=None
+Previous=0930
